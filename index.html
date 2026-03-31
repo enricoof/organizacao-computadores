@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organização de Computadores</title>
+
+<style>
+body { font-family: Arial; margin: 0; background: #0f172a; color: #e2e8f0; }
+header { background: linear-gradient(90deg, #22c55e, #06b6d4); padding: 20px; text-align: center; }
+.container { padding: 15px; }
+.tabs { display: flex; gap: 5px; margin-bottom: 15px; }
+.tab { flex: 1; padding: 8px; text-align: center; background: #1e293b; border-radius: 8px; cursor: pointer; font-size: 12px; }
+.active { background: #22c55e; }
+.card { background: #1e293b; padding: 15px; border-radius: 12px; margin-bottom: 15px; }
+.flashcard { background: #334155; padding: 20px; border-radius: 10px; text-align: center; cursor: pointer; margin-bottom: 10px; }
+button { padding: 10px; border: none; border-radius: 8px; background: #06b6d4; color: white; cursor: pointer; margin-top: 5px; width: 100%; }
+.hidden { display: none; }
+.answer { background: #020617; padding: 10px; border-radius: 8px; margin-top: 10px; font-size: 13px; }
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>💻 Organização de Computadores</h2>
+<p>Modo Prova</p>
+</header>
+
+<div class="container">
+
+<div class="tabs">
+<div class="tab active" onclick="showTab('prova')">Prova</div>
+<div class="tab" onclick="showTab('resumo')">Resumo</div>
+<div class="tab" onclick="showTab('flashcards')">Flashcards</div>
+<div class="tab" onclick="showTab('quiz')">Quiz</div>
+</div>
+
+<!-- PROVA -->
+<div id="prova">
+
+<div class="card">
+<h3>1) Funcionamento geral</h3>
+<div class="answer">
+Ao ligar o computador, a CPU inicia a execução de instruções armazenadas na memória. 
+O processador busca instruções, interpreta e executa. Dispositivos de entrada (teclado/mouse) enviam dados para a memória e CPU, enquanto dispositivos de saída exibem resultados.
+</div>
+</div>
+
+<div class="card">
+<h3>2) Gerações</h3>
+<div class="answer">
+1ª: Válvulas (ENIAC)<br>
+2ª: Transistores<br>
+3ª: Circuitos integrados<br>
+4ª: Microprocessadores<br>
+5ª: Inteligência artificial<br>
+6ª: Computação moderna (alta performance, paralelismo)
+</div>
+</div>
+
+<div class="card">
+<h3>3) Von Neumann</h3>
+<div class="answer">
+Modelo onde dados e instruções ficam na mesma memória. 
+Possui CPU, memória e dispositivos de entrada/saída.
+</div>
+</div>
+
+<div class="card">
+<h3>4) Componentes</h3>
+<div class="answer">
+Clock: sincroniza<br>
+UC: controla<br>
+ULA: cálculos<br>
+ACC: armazena resultados<br>
+CI/PC: próxima instrução<br>
+RI: instrução atual<br>
+MBR: dados<br>
+MAR: endereço<br>
+DI: decodifica instruções
+</div>
+</div>
+
+<div class="card">
+<h3>5) Barramentos</h3>
+<div class="answer">
+Dados: transporta dados<br>
+Endereço: indica posição<br>
+Controle: sinais de controle
+</div>
+</div>
+
+<div class="card">
+<h3>6) I/O</h3>
+<div class="answer">
+Dispositivos que permitem entrada e saída de dados (teclado, mouse, monitor).
+</div>
+</div>
+
+<div class="card">
+<h3>7) Periféricos</h3>
+<div class="answer">
+Dispositivos externos ao núcleo do computador, chamados assim por estarem "ao redor".
+</div>
+</div>
+
+<div class="card">
+<h3>8) Placa-mãe</h3>
+<div class="answer">
+Placa principal que conecta todos os componentes.<br>
+On-board: integrado<br>
+Off-board: separado
+</div>
+</div>
+
+<div class="card">
+<h3>9) Operações</h3>
+<div class="answer">
+Aritméticas: soma<br>
+Lógicas: AND<br>
+Movimentação: transferir dados<br>
+I/O: entrada e saída
+</div>
+</div>
+
+<div class="card">
+<h3>10) ULA vs FPU</h3>
+<div class="answer">
+ULA: operações inteiras e lógicas<br>
+FPU: operações com números decimais
+</div>
+</div>
+
+</div>
+
+<!-- RESUMO -->
+<div id="resumo" class="hidden">
+<div class="card">
+<h3>CPU</h3>
+<p>Processa dados e controla operações</p>
+</div>
+
+<div class="card">
+<h3>Ciclo</h3>
+<p>Buscar → Decodificar → Executar</p>
+</div>
+
+<div class="card">
+<h3>Von Neumann</h3>
+<p>Programa armazenado na memória</p>
+</div>
+</div>
+
+<!-- FLASHCARDS -->
+<div id="flashcards" class="hidden">
+
+<div class="flashcard" onclick="flip(this)">O que é CPU?</div>
+<div class="flashcard" onclick="flip(this)">O que é ULA?</div>
+<div class="flashcard" onclick="flip(this)">O que é Von Neumann?</div>
+<div class="flashcard" onclick="flip(this)">O que é barramento?</div>
+
+</div>
+
+<!-- QUIZ -->
+<div id="quiz" class="hidden">
+
+<div class="card">
+<h3>Qual componente faz cálculos?</h3>
+<button onclick="check(this,true)">ULA</button>
+<button onclick="check(this,false)">UC</button>
+<button onclick="check(this,false)">MAR</button>
+</div>
+
+<div class="card">
+<h3>Qual barramento transporta dados?</h3>
+<button onclick="check(this,true)">Dados</button>
+<button onclick="check(this,false)">Controle</button>
+<button onclick="check(this,false)">Endereço</button>
+</div>
+
+</div>
+
+</div>
+
+<script>
+function showTab(tab) {
+  document.querySelectorAll("div[id]").forEach(el => el.classList.add("hidden"));
+  document.getElementById(tab).classList.remove("hidden");
+
+  document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+  event.target.classList.add("active");
+}
+
+function flip(el) {
+  const map = {
+    "O que é CPU?": "Unidade central de processamento",
+    "O que é ULA?": "Executa operações matemáticas e lógicas",
+    "O que é Von Neumann?": "Modelo com memória única para dados e instruções",
+    "O que é barramento?": "Caminho de comunicação de dados"
+  };
+
+  const reverseMap = {};
+  for (let key in map) reverseMap[map[key]] = key;
+
+  if (map[el.innerText]) el.innerText = map[el.innerText];
+  else if (reverseMap[el.innerText]) el.innerText = reverseMap[el.innerText];
+}
+
+function check(btn, correct) {
+  btn.style.background = correct ? "green" : "red";
+}
+</script>
+
+</body>
+</html>
