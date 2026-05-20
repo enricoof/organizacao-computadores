@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arquitetura Empresarial - Revisão</title>
+
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; line-height: 1.5; }
+header { background: linear-gradient(90deg, #8b5cf6, #3b82f6); padding: 20px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.3); }
+header h2 { margin: 0 0 5px 0; font-size: 22px; color: #ffffff;}
+header p { margin: 0; font-size: 14px; opacity: 0.9; }
+.container { padding: 15px; max-width: 800px; margin: 0 auto; }
+.tabs { display: flex; gap: 5px; margin-bottom: 20px; overflow-x: auto; padding-bottom: 5px;}
+.tab { flex: 1; min-width: 80px; padding: 10px 5px; text-align: center; background: #1e293b; border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: bold; transition: background 0.2s; }
+.active { background: #8b5cf6; color: white; }
+.card { background: #1e293b; padding: 18px; border-radius: 12px; margin-bottom: 15px; border-left: 4px solid #3b82f6; box-shadow: 0 2px 4px rgba(0,0,0,0.2); }
+.card h3 { margin-top: 0; margin-bottom: 10px; color: #60a5fa; font-size: 16px; }
+.flashcard { background: linear-gradient(135deg, #334155, #1e293b); padding: 25px 15px; border-radius: 10px; text-align: center; cursor: pointer; margin-bottom: 12px; font-weight: bold; font-size: 15px; border: 1px solid #475569; transition: transform 0.2s, background 0.2s; min-height: 60px; display: flex; align-items: center; justify-content: center; }
+.flashcard:active { transform: scale(0.98); }
+button { padding: 12px; border: none; border-radius: 8px; background: #334155; color: white; cursor: pointer; margin-top: 8px; width: 100%; font-size: 14px; transition: background 0.2s; border: 1px solid #475569; text-align: left; }
+button:hover { background: #475569; }
+.hidden { display: none; }
+.answer { background: #020617; padding: 12px; border-radius: 8px; margin-top: 10px; font-size: 14px; color: #cbd5e1; }
+.highlight { color: #8b5cf6; font-weight: bold; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px; }
+th, td { border: 1px solid #475569; padding: 8px; text-align: left; }
+th { background-color: #334155; color: white; }
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>🏢 Arquitetura Empresarial</h2>
+<p>Unidade I e II - Modo Prova</p>
+</header>
+
+<div class="container">
+
+<div class="tabs">
+<div class="tab active" onclick="showTab('prova')">📝 Questões</div>
+<div class="tab" onclick="showTab('resumo')">📚 Resumo</div>
+<div class="tab" onclick="showTab('flashcards')">🗂️ Flashcards</div>
+<div class="tab" onclick="showTab('quiz')">🎯 Quiz</div>
+</div>
+
+<div id="prova">
+
+<div class="card">
+<h3>1) Qual o conceito formal de Arquitetura Empresarial?</h3>
+<div class="answer">
+É definida como uma <span class="highlight">coleção de documentos especiais (artefatos)</span> que descrevem os vários aspectos de uma organização, promovendo a integração e a comunicação entre as partes interessadas. Ela alinha a TI aos objetivos estratégicos do negócio.
+</div>
+</div>
+
+<div class="card">
+<h3>2) Qual é o papel do Arquiteto Empresarial (Corporativo)?</h3>
+<div class="answer">
+Ele atua como a "ponte" entre o Negócio e a TI. Suas responsabilidades incluem:<br>
+- Conhecer os objetivos estratégicos da empresa.<br>
+- Analisar a estrutura e processos atuais.<br>
+- Propor uma nova estrutura de TI e processos que atenda perfeitamente a esses objetivos de negócio.
+</div>
+</div>
+
+<div class="card">
+<h3>3) Como a Metáfora do Iceberg se aplica aos domínios da Arquitetura?</h3>
+<div class="answer">
+<b>Parte Visível (Acima d'água): Domínios Funcionais (Essenciais).</b> São ligados direto ao negócio (Negócio, Aplicativos e Dados).<br>
+<b>Parte Submersa (Abaixo d'água): Domínios Não Funcionais (Suporte).</b> Dão sustentação ao negócio, mas os usuários não veem diretamente (Infraestrutura, Integração e Segurança).
+</div>
+</div>
+
+<div class="card">
+<h3>4) O que é o framework TOGAF e qual o seu núcleo?</h3>
+<div class="answer">
+É um framework (estrutura/checklist de apoio) desenvolvido pelo <i>The Open Group</i>, baseado no TAFIM do Departamento de Defesa dos EUA. 
+O seu núcleo é o <span class="highlight">TOGAF ADM (Método de Desenvolvimento de Arquitetura)</span>, um passo a passo circular contendo fases de A a H, além das fases Preliminar e de Requisitos.
+</div>
+</div>
+
+<div class="card">
+<h3>5) O que é SOA (Arquitetura Orientada a Serviços)?</h3>
+<div class="answer">
+É um modelo de desenvolvimento de sistemas distribuídos onde os componentes são <span class="highlight">serviços autônomos e reutilizáveis</span>. Eles executam em computadores que podem estar geograficamente distribuídos e se comunicam usando protocolos padronizados.
+</div>
+</div>
+
+<div class="card">
+<h3>6) SOA é a mesma coisa que Web Service?</h3>
+<div class="answer">
+<b>Não.</b> O SOA é o conceito arquitetural (o paradigma de dividir o sistema em serviços independentes). O <i>Web Service</i> é a tecnologia (uma das formas de implementar o SOA na prática usando a internet, HTTP, SOAP, etc.).
+</div>
+</div>
+
+<div class="card">
+<h3>7) O que é o WSDL no contexto de SOA?</h3>
+<div class="answer">
+O WSDL é o <b>Contrato do Serviço</b> (escrito em XML). Ele define 3 coisas essenciais para o "Solicitante" usar o serviço:<br>
+1. <b>O que faz:</b> Quais as operações disponíveis.<br>
+2. <b>Como comunica:</b> Qual o protocolo (ex: SOAP).<br>
+3. <b>Onde encontrar:</b> Qual o endereço (URI/Endpoint).
+</div>
+</div>
+
+<div class="card">
+<h3>8) Quais são os três processos centrais da Governança SOA?</h3>
+<div class="answer">
+<b>1. Conformidade (Compliance):</b> Garante que as normas e políticas estão sendo seguidas.<br>
+<b>2. Dispensa:</b> Lida com exceções, autorizando que uma área siga um caminho diferente caso necessário.<br>
+<b>3. Comunicação:</b> Disseminação de diretrizes, regras e responsabilidades para a organização.
+</div>
+</div>
+
+</div>
+
+<div id="resumo" class="hidden">
+<div class="card">
+<h3>As 4 Camadas do TOGAF</h3>
+<p>O TOGAF propõe mudanças organizadas em quatro visões:</p>
+<ul style="padding-left: 20px; margin-top: 5px; font-size: 14px;">
+    <li><b>🏢 Negócio:</b> Objetivos e estratégias da organização.</li>
+    <li><b>📊 Dados:</b> Estruturas de dados e como a empresa lida com eles.</li>
+    <li><b>📱 Aplicação:</b> Softwares e sistemas utilizados pela empresa.</li>
+    <li><b>⚙️ Tecnologia (Infraestrutura):</b> Hardwares, servidores, rede.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Atores do SOA</h3>
+<ul style="padding-left: 20px; margin-top: 5px; font-size: 14px;">
+    <li><b>Provedor do Serviço:</b> Cria o serviço e escreve o contrato (WSDL).</li>
+    <li><b>Solicitante do Serviço:</b> Consome o serviço pronto, poupando trabalho.</li>
+    <li><b>Registro de Serviços:</b> Um "catálogo" opcional (UDDI) onde se pesquisa por serviços.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Ciclo de Vida (Solução e Serviço SOA)</h3>
+<p style="font-size: 14px;">Tanto a Solução inteira quanto os Serviços avulsos passam pelas mesmas etapas: <br>
+<b>Conceituação &rarr; Projeto &rarr; Desenvolvimento &rarr; Implantação &rarr; Gerenciamento &rarr; Descomissionamento</b> (quando o serviço é aposentado).</p>
+</div>
+
+</div>
+
+<div id="flashcards" class="hidden">
+<p style="font-size: 13px; text-align: center; color: #94a3b8;">Toque no cartão para ver a resposta!</p>
+
+<div class="flashcard" onclick="flip(this)">O que significa a sigla ADM no TOGAF?</div>
+<div class="flashcard" onclick="flip(this)">Qual a diferença entre Domínios Funcionais e Não Funcionais?</div>
+<div class="flashcard" onclick="flip(this)">Quais os 3 componentes vitais do documento WSDL?</div>
+<div class="flashcard" onclick="flip(this)">Em SOA, a TI deixou de ser "Despesa" para ser o quê?</div>
+<div class="flashcard" onclick="flip(this)">O que o processo de "Dispensa" faz na Governança SOA?</div>
+
+</div>
+
+<div id="quiz" class="hidden">
+
+<div class="card">
+<h3>1. Segundo o TOGAF, qual das alternativas abaixo faz parte da "Parte Visível do Iceberg" (Domínios Funcionais)?</h3>
+<button onclick="check(this,false)">Segurança e Criptografia.</button>
+<button onclick="check(this,true)">Aplicativos e Dados.</button>
+<button onclick="check(this,false)">Infraestrutura e Redes.</button>
+</div>
+
+<div class="card">
+<h3>2. No contexto do Jargão da área, qual a definição correta de "Partes Interessadas" (Stakeholders)?</h3>
+<button onclick="check(this,true)">As Áreas de Negócio somadas às Áreas de TI.</button>
+<button onclick="check(this,false)">Apenas as Áreas de Negócio (RH, Financeiro).</button>
+<button onclick="check(this,false)">Apenas a alta cúpula da Diretoria.</button>
+</div>
+
+<div class="card">
+<h3>3. Qual protocolo padrão define como os endereços são representados em mensagens de Web Services (SOA)?</h3>
+<button onclick="check(this,false)">WS-Security</button>
+<button onclick="check(this,false)">UDDI</button>
+<button onclick="check(this,true)">WS-Addressing</button>
+</div>
+
+<div class="card">
+<h3>4. Qual é o papel principal da etapa de Descomissionamento no ciclo de vida de um serviço SOA?</h3>
+<button onclick="check(this,false)">Projetar e conceituar uma nova aplicação para substituir o serviço atual.</button>
+<button onclick="check(this,true)">Retirar (aposentar) o serviço de operação quando ele não é mais necessário, de forma controlada.</button>
+<button onclick="check(this,false)">Disseminar a comunicação de novos processos e funções para a equipe.</button>
+</div>
+
+<div class="card">
+<h3>5. Sobre Arquitetura Orientada a Serviços (SOA), é correto afirmar:</h3>
+<button onclick="check(this,true)">Serviços são autônomos, possuem baixo acoplamento e alto índice de reutilização.</button>
+<button onclick="check(this,false)">O solicitante do serviço precisa saber o código interno exato de como o serviço foi programado.</button>
+<button onclick="check(this,false)">SOA é aplicável exclusivamente a computadores conectados na mesma rede física local.</button>
+</div>
+
+</div>
+
+</div>
+
+<script>
+function showTab(tab) {
+  document.querySelectorAll("div[id]").forEach(el => {
+      if(el.parentElement.className === "container") {
+          el.classList.add("hidden");
+      }
+  });
+  document.getElementById(tab).classList.remove("hidden");
+
+  document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+  event.target.classList.add("active");
+}
+
+function flip(el) {
+  // Mapa de Perguntas -> Respostas
+  const map = {
+    "O que significa a sigla ADM no TOGAF?": "Método de Desenvolvimento de Arquitetura (Architecture Development Method).",
+    "Qual a diferença entre Domínios Funcionais e Não Funcionais?": "Funcionais (visíveis) ligam-se direto ao Negócio, Aplicativos e Dados. Não Funcionais (submersos) dão suporte (Infraestrutura, Integração e Segurança).",
+    "Quais os 3 componentes vitais do documento WSDL?": "1. O que o serviço faz. 2. Como ele se comunica. 3. Onde encontrá-lo (Endpoint).",
+    "Em SOA, a TI deixou de ser 'Despesa' para ser o quê?": "Um Ativo Estratégico, que viabiliza o negócio e facilita a mudança organizacional.",
+    "O que o processo de 'Dispensa' faz na Governança SOA?": "É o processo que aprova (ou não) o uso de rotas alternativas/exceções quando a regra de Conformidade (Compliance) não pode ser seguida à risca."
+  };
+
+  const reverseMap = {};
+  for (let key in map) reverseMap[map[key]] = key;
+
+  el.style.opacity = 0;
+  setTimeout(() => {
+      if (map[el.innerText]) {
+          el.innerText = map[el.innerText];
+          el.style.color = "#a78bfa"; 
+      } else if (reverseMap[el.innerText]) {
+          el.innerText = reverseMap[el.innerText];
+          el.style.color = "#e2e8f0";
+      }
+      el.style.opacity = 1;
+  }, 150);
+}
+
+function check(btn, correct) {
+  const buttons = btn.parentElement.querySelectorAll("button");
+  buttons.forEach(b => {
+      b.disabled = true;
+      b.style.opacity = "0.6";
+      b.style.cursor = "default";
+  });
+  
+  if(correct) {
+      btn.style.background = "#16a34a"; // Verde
+      btn.style.opacity = "1";
+      btn.innerHTML += " ✅";
+  } else {
+      btn.style.background = "#dc2626"; // Vermelho
+      btn.style.opacity = "1";
+      btn.innerHTML += " ❌";
+      buttons.forEach(b => {
+          if(b.getAttribute('onclick').includes('true')) {
+              b.style.background = "#16a34a";
+              b.style.opacity = "1";
+          }
+      });
+  }
+}
+</script>
+
+</body>
+</html>
